@@ -1,0 +1,18 @@
+{
+  "name": "bearworks",
+  "owner": {
+    "name": "Bearworks",
+    "email": "support@bearworks.com"
+  },
+  "metadata": {
+    "description": "Bearworks plugins for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "bearworks",
+      "source": "./plugins/bearworks",
+      "description": "Sales call history, transcripts, analytics and AI voice agents from Bearworks.",
+      "version": "1.0.0"
+    }
+  ]
+}
