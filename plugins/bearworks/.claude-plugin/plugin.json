@@ -10,6 +10,9 @@
   "homepage": "https://www.bearworks.com",
   "repository": "https://github.com/Bear-Works/bearworks-claude-plugin",
   "privacyPolicyUrl": "https://www.bearworks.com/privacy-policy",
+  "supportUrl": "https://github.com/Bear-Works/bearworks-claude-plugin/blob/main/SUPPORT.md",
+  "documentationUrl": "https://floor.bearworks.com/api/v1/external/docs",
+  "termsOfServiceUrl": "https://www.bearworks.com/terms",
   "license": "MIT",
   "keywords": ["sales", "dialer", "voice-agents", "call-analytics", "transcripts"]
 }
